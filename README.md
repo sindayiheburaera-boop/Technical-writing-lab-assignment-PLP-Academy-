@@ -82,7 +82,7 @@ Action: Click the pencil icon next to the README file.
 
 Expected result: The README editing interface appears.
 
-Step 10: Enter project information
+Step 10: Enter project information.
 
 Action: Type a short introduction explaining the purpose of your project.
 
